@@ -1,3 +1,4 @@
+
 # Hi, I'm Sohaib Chaudhry 👋
 
 **AI Automation & Agentic AI Engineer | Former Founder of NexVoice AI | AI Instructor**
@@ -23,7 +24,7 @@ As the former founder of NexVoice AI, I worked with international businesses acr
 
 ## Engineering Portfolio
 
-My portfolio includes client case studies, independent demonstrations and workflows.
+My portfolio includes client case studies, independent demonstrations, and automation workflows.
 
 | Area | Selected work | Explore |
 |---|---|---|
@@ -31,9 +32,7 @@ My portfolio includes client case studies, independent demonstrations and workfl
 | Voice AI | Inbound and outbound conversational agents, quotes and appointment booking | [Inbound agent demo](https://www.tella.com/video/ai-inbound-voice-agent-dci6) |
 | Web Development | Client business websites, professional portfolios and e-commerce storefronts | [Live projects below](#web-development) |
 
-<!-- Replace the general repository link above with your exact AI Automation Portfolio repository URL. Add direct Voice AI and Web Development repository links once confirmed. -->
-
-### Additional automation projects
+### Additional Automation Projects
 
 - [WhatsApp AI Appointment Booking Chatbot](https://github.com/SOHAIBCHAWDRY/Booking-automation) — Claude AI, Redis conversation memory, Google Calendar and Google Sheets workflow template.
 - [AI Lead Generation & Reporting](https://github.com/SOHAIBCHAWDRY/Lead-generation) — Apollo.io, AI lead scoring, CRM integration and reporting workflow template.
@@ -60,6 +59,14 @@ flowchart TD
 [![Live Website](https://img.shields.io/badge/Live-Website-2ea44f?style=for-the-badge)](https://www.sweetpeaspace.uk/)
 [![Watch Demo](https://img.shields.io/badge/Watch-Inbound_Voice_Demo-7C3AED?style=for-the-badge)](https://www.tella.com/video/ai-inbound-voice-agent-dci6)
 
+## Client Testimonial & Feedback
+
+Client satisfaction is an important part of my work. I focus on delivering practical AI solutions that address real business challenges, streamline operations, and create measurable value.
+
+The following video testimonial provides firsthand client feedback on their experience working with me.
+
+[![Watch Client Testimonial](https://img.shields.io/badge/Watch-Client_Video_Testimonial-2EA44F?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1V4cvSpITcPn874__F3DlP7bozMP9IgGA/view?usp=sharing)
+
 ## Web Development
 
 | Project | Category | Live website |
@@ -71,14 +78,11 @@ flowchart TD
 
 ## AI Education & Technical Leadership
 
-I teach students about artificial intelligence, AI agents, workflow automation, conversational Voice AI, and practical AI development. As an AI automation instructor, I have trained over 500 students and created hands-on learning materials and technical lectures.
+I teach students about artificial intelligence, AI agents, workflow automation, conversational Voice AI, and practical AI development.
+
+As an AI automation instructor, I have trained over 500 students and created hands-on learning materials and technical lectures.
 
 [![Watch AI Tutorials](https://img.shields.io/badge/Watch-AI_Tutorials-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@sohaibvoice-l6t)
-
-<!-- CLIENT TESTIMONIAL: When your authorized video link is ready, insert a visible section here:
-## Client Testimonial
-[Watch client video testimonial](YOUR_VIDEO_URL)
--->
 
 ## Technical Expertise
 
@@ -98,8 +102,10 @@ I can design and implement automation workflows across **n8n, Make.com, and Zapi
 
 ## Let's Connect
 
-I'm interested in full-time remote opportunities in Agentic AI, AI automation, conversational AI and AI systems engineering.
+I'm interested in full-time remote opportunities in Agentic AI, AI automation, conversational AI, and AI systems engineering.
 
-- [LinkedIn](https://www.linkedin.com/in/sohaibchaudhary/)
-- [GitHub](https://github.com/SOHAIBCHAWDRY)
-- [YouTube — AI Education](https://youtube.com/@sohaibvoice-l6t)
+- **Location:** Lahore, Pakistan
+- **Availability:** Full-time global remote opportunities
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sohaibchaudhary/)
+- **GitHub:** [Explore my projects](https://github.com/SOHAIBCHAWDRY)
+- **YouTube:** [AI Education & Tutorials](https://youtube.com/@sohaibvoice-l6t)
