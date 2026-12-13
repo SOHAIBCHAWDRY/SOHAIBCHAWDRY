@@ -23,7 +23,7 @@ As the former founder of NexVoice AI, I worked with international businesses acr
 
 ## Engineering Portfolio
 
-My portfolio includes client case studies, independent demonstrations and workflow templates. Demo templates are not presented as verified client deployments.
+My portfolio includes client case studies, independent demonstrations and workflows.
 
 | Area | Selected work | Explore |
 |---|---|---|
